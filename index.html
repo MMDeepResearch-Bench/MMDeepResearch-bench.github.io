@@ -672,41 +672,41 @@
 (() => {
   let DATA = [
     // Single-Modal, Offline (no web search)
-    { category: "single", retrieval: "offline", model: "OpenAI o3-mini", overall: 31.96, read: 53.75, insh: 52.65, stru: 37.11, vef: 13.57, con: 28.45, cov: 33.74, fid: 48.35, sem: 15.47, acc: 90.00, vqa: 12.60 },
-    { category: "single", retrieval: "offline", model: "DeepSeek-V3.2", overall: 43.71, read: 75.37, insh: 87.82, stru: 58.16, vef: 19.28, con: 33.34, cov: 45.48, fid: 18.77, sem: 42.19, acc: 83.85, vqa: 12.88 },
-    { category: "single", retrieval: "offline", model: "Kimi K2 (Thinking)", overall: 36.91, read: 71.34, insh: 77.27, stru: 47.34, vef: 17.14, con: 23.54, cov: 24.62, fid: 27.20, sem: 42.00, acc: 90.00, vqa: 9.50 },
-    { category: "single", retrieval: "offline", model: "Qwen 3 235B (A22B)", overall: 36.04, read: 77.56, insh: 85.74, stru: 54.05, vef: 17.14, con: 35.60, cov: 45.73, fid: 22.98, sem: 20.43, acc: 53.09, vqa: 4.95 },
+    { category: "single", retrieval: "offline", model: "OpenAI o3-mini", overall: 31.96, read: 51.32, insh: 52.65, stru: 37.11, vef: 13.57, con: 28.45, cov: 33.74, fid: 48.35, sem: 15.47, acc: 90.00, vqa: 12.60 },
+    { category: "single", retrieval: "offline", model: "DeepSeek-V3.2", overall: 43.71, read: 59.06, insh: 87.82, stru: 58.16, vef: 19.29, con: 33.34, cov: 45.48, fid: 18.77, sem: 42.19, acc: 83.85, vqa: 12.88 },
+    { category: "single", retrieval: "offline", model: "Kimi K2 (Thinking)", overall: 36.91, read: 55.60, insh: 77.27, stru: 47.34, vef: 17.14, con: 23.54, cov: 24.62, fid: 27.20, sem: 42.00, acc: 90.00, vqa: 9.50 },
+    { category: "single", retrieval: "offline", model: "Qwen 3 235B (A22B)", overall: 36.04, read: 57.77, insh: 85.74, stru: 54.05, vef: 17.14, con: 35.60, cov: 45.73, fid: 22.98, sem: 20.43, acc: 53.09, vqa: 4.95 },
 
     // Multimodal, Offline
-    { category: "multimodal", retrieval: "offline", model: "Qwen 3 VL 235B (A22B)", overall: 35.08, read: 77.01, insh: 86.48, stru: 52.21, vef: 43.57, con: 18.34, cov: 15.25, fid: 10.68, sem: 30.58, acc: 93.52, vqa: 16.98 },
-    { category: "multimodal", retrieval: "offline", model: "GPT-4o", overall: 28.62, read: 52.52, insh: 68.41, stru: 40.90, vef: 10.04, con: 10.94, cov: 4.61, fid: 11.89, sem: 24.10, acc: 71.43, vqa: 18.72 },
-    { category: "multimodal", retrieval: "offline", model: "GPT-4.1", overall: 36.95, read: 79.34, insh: 89.04, stru: 53.00, vef: 39.29, con: 15.90, cov: 10.06, fid: 5.61, sem: 29.66, acc: 80.56, vqa: 19.92 },
-    { category: "multimodal", retrieval: "offline", model: "GPT-4.1 mini", overall: 34.23, read: 71.25, insh: 83.62, stru: 49.60, vef: 12.86, con: 24.20, cov: 25.44, fid: 12.33, sem: 32.62, acc: 89.91, vqa: 13.21 },
-    { category: "multimodal", retrieval: "offline", model: "GPT-4.1 nano", overall: 28.07, read: 49.77, insh: 64.82, stru: 37.28, vef: 10.79, con: 18.99, cov: 19.86, fid: 24.42, sem: 27.02, acc: 76.30, vqa: 13.04 },
-    { category: "multimodal", retrieval: "offline", model: "GPT-5 mini", overall: 38.49, read: 70.06, insh: 81.73, stru: 47.18, vef: 39.29, con: 20.02, cov: 26.64, fid: 32.61, sem: 33.90, acc: 94.23, vqa: 15.60 },
-    { category: "multimodal", retrieval: "offline", model: "GPT-5.1", overall: 32.69, read: 79.34, insh: 89.04, stru: 53.00, vef: 35.71, con: 15.90, cov: 2.30, fid: 13.67, sem: 22.03, acc: 84.29, vqa: 14.32 },
-    { category: "multimodal", retrieval: "offline", model: "GPT-5.2", overall: 32.76, read: 69.75, insh: 83.92, stru: 54.31, vef: 46.43, con: 14.00, cov: 1.43, fid: 5.30, sem: 12.83, acc: 50.00, vqa: 9.16 },
+    { category: "multimodal", retrieval: "offline", model: "Qwen 3 VL 235B (A22B)", overall: 35.08, read: 58.47, insh: 86.48, stru: 52.21, vef: 43.57, con: 18.34, cov: 15.25, fid: 10.68, sem: 30.58, acc: 93.52, vqa: 16.98 },
+    { category: "multimodal", retrieval: "offline", model: "GPT-4o", overall: 28.62, read: 54.38, insh: 68.41, stru: 40.90, vef: 10.04, con: 10.94, cov: 4.61, fid: 11.89, sem: 24.10, acc: 71.43, vqa: 18.72 },
+    { category: "multimodal", retrieval: "offline", model: "GPT-4.1", overall: 36.95, read: 58.29, insh: 89.04, stru: 53.00, vef: 39.29, con: 15.90, cov: 10.06, fid: 5.61, sem: 29.66, acc: 80.56, vqa: 19.92 },
+    { category: "multimodal", retrieval: "offline", model: "GPT-4.1 mini", overall: 34.23, read: 57.61, insh: 83.62, stru: 49.60, vef: 12.86, con: 24.20, cov: 25.44, fid: 12.33, sem: 32.62, acc: 89.91, vqa: 13.21 },
+    { category: "multimodal", retrieval: "offline", model: "GPT-4.1 nano", overall: 28.07, read: 51.74, insh: 64.82, stru: 37.28, vef: 10.79, con: 18.99, cov: 19.86, fid: 24.42, sem: 27.02, acc: 76.30, vqa: 13.04 },
+    { category: "multimodal", retrieval: "offline", model: "GPT-5 mini", overall: 38.49, read: 51.57, insh: 81.73, stru: 47.18, vef: 39.29, con: 20.02, cov: 26.64, fid: 32.61, sem: 33.90, acc: 94.23, vqa: 15.60 },
+    { category: "multimodal", retrieval: "offline", model: "GPT-5.1", overall: 32.69, read: 56.41, insh: 83.57, stru: 51.80, vef: 35.71, con: 13.22, cov: 2.30, fid: 13.67, sem: 22.03, acc: 84.29, vqa: 14.32 },
+    { category: "multimodal", retrieval: "offline", model: "GPT-5.2", overall: 32.76, read: 59.34, insh: 83.92, stru: 54.31, vef: 46.43, con: 14.00, cov: 1.43, fid: 5.30, sem: 12.83, acc: 50.00, vqa: 9.16 },
     { category: "multimodal", retrieval: "offline", model: "GPT-5.4", overall: 40.84, read: 59.17, insh: 76.44, stru: 49.26, vef: 52.45, con: 14.56, cov: 6.75, fid: 5.75, sem: 19.56, acc: 69.23, vqa: 12.60 },
-    { category: "multimodal", retrieval: "offline", model: "Grok-3", overall: 29.89, read: 75.17, insh: 86.13, stru: 52.24, vef: 20.00, con: 12.57, cov: 5.79, fid: 2.80, sem: 22.18, acc: 68.39, vqa: 13.89 },
-    { category: "multimodal", retrieval: "offline", model: "Grok-4 (Fast Reasoning)", overall: 36.10, read: 60.62, insh: 80.49, stru: 52.99, vef: 36.43, con: 17.30, cov: 14.62, fid: 6.12, sem: 28.46, acc: 87.45, vqa: 19.34 },
+    { category: "multimodal", retrieval: "offline", model: "Grok-3", overall: 29.89, read: 56.14, insh: 86.13, stru: 52.24, vef: 20.00, con: 12.57, cov: 5.79, fid: 2.80, sem: 22.18, acc: 68.39, vqa: 13.89 },
+    { category: "multimodal", retrieval: "offline", model: "Grok-4 (Fast Reasoning)", overall: 36.10, read: 57.48, insh: 80.49, stru: 52.99, vef: 36.43, con: 17.30, cov: 14.62, fid: 6.12, sem: 28.46, acc: 87.45, vqa: 19.34 },
 
     // Multimodal, Web Search enabled (non-agent)
-    { category: "multimodal", retrieval: "search", model: "Claude 4.5 Haiku", overall: 33.67, read: 74.60, insh: 81.80, stru: 53.22, vef: 28.57, con: 17.90, cov: 14.10, fid: 18.56, sem: 25.98, acc: 76.90, vqa: 11.70 },
-    { category: "multimodal", retrieval: "search", model: "Claude 4.5 Sonnet", overall: 33.61, read: 77.63, insh: 82.31, stru: 51.65, vef: 32.14, con: 14.36, cov: 15.09, fid: 16.11, sem: 20.73, acc: 70.13, vqa: 14.41 },
-    { category: "multimodal", retrieval: "search", model: "Claude 4.5 Opus", overall: 33.84, read: 77.81, insh: 83.86, stru: 50.70, vef: 35.00, con: 30.64, cov: 41.14, fid: 21.97, sem: 21.30, acc: 77.21, vqa: 14.75 },
-    { category: "multimodal", retrieval: "search", model: "Gemini 2.5 Flash", overall: 38.40, read: 56.22, insh: 68.58, stru: 55.44, vef: 32.86, con: 25.35, cov: 27.77, fid: 38.30, sem: 40.67, acc: 75.96, vqa: 25.49 },
-    { category: "multimodal", retrieval: "search", model: "Gemini 2.5 Pro", overall: 38.04, read: 80.04, insh: 85.94, stru: 51.44, vef: 38.57, con: 30.18, cov: 28.77, fid: 14.98, sem: 19.47, acc: 92.86, vqa: 12.50 },
-    { category: "multimodal", retrieval: "search", model: "Gemini 3 Flash", overall: 44.43, read: 81.22, insh: 90.22, stru: 52.00, vef: 45.71, con: 31.95, cov: 35.07, fid: 15.42, sem: 36.61, acc: 87.31, vqa: 18.99 },
-    { category: "multimodal", retrieval: "search", model: "Gemini 3 Pro", overall: 44.68, read: 58.05, insh: 75.39, stru: 49.85, vef: 46.43, con: 37.98, cov: 41.85, fid: 6.46, sem: 40.69, acc: 80.44, vqa: 23.15 },
+    { category: "multimodal", retrieval: "search", model: "Claude 4.5 Haiku", overall: 33.67, read: 58.34, insh: 81.80, stru: 53.22, vef: 28.57, con: 17.90, cov: 14.10, fid: 18.56, sem: 25.98, acc: 76.90, vqa: 11.70 },
+    { category: "multimodal", retrieval: "search", model: "Claude 4.5 Sonnet", overall: 33.61, read: 57.14, insh: 82.31, stru: 51.65, vef: 32.14, con: 14.36, cov: 15.09, fid: 16.11, sem: 20.73, acc: 70.13, vqa: 14.41 },
+    { category: "multimodal", retrieval: "search", model: "Claude 4.5 Opus", overall: 33.84, read: 55.73, insh: 83.86, stru: 50.70, vef: 35.00, con: 30.64, cov: 41.14, fid: 21.97, sem: 21.30, acc: 77.21, vqa: 14.75 },
+    { category: "multimodal", retrieval: "search", model: "Gemini 2.5 Flash", overall: 38.40, read: 55.44, insh: 68.58, stru: 46.91, vef: 32.86, con: 25.35, cov: 27.77, fid: 38.30, sem: 40.67, acc: 75.96, vqa: 25.49 },
+    { category: "multimodal", retrieval: "search", model: "Gemini 2.5 Pro", overall: 38.04, read: 56.06, insh: 85.94, stru: 51.44, vef: 38.57, con: 30.18, cov: 28.77, fid: 14.98, sem: 19.47, acc: 92.86, vqa: 12.50 },
+    { category: "multimodal", retrieval: "search", model: "Gemini 3 Flash", overall: 44.43, read: 56.59, insh: 90.22, stru: 52.00, vef: 45.71, con: 31.95, cov: 35.07, fid: 15.42, sem: 36.61, acc: 87.31, vqa: 18.99 },
+    { category: "multimodal", retrieval: "search", model: "Gemini 3 Pro", overall: 44.68, read: 57.38, insh: 75.39, stru: 49.85, vef: 46.43, con: 37.98, cov: 41.85, fid: 6.46, sem: 40.69, acc: 80.44, vqa: 23.15 },
     { category: "multimodal", retrieval: "search", model: "Gemini 3.1 Flash Lite", overall: 49.08, read: 56.56, insh: 86.11, stru: 48.88, vef: 30.89, con: 12.28, cov: 11.65, fid: 18.52, sem: 53.04, acc: 87.86, vqa: 28.91 },
     { category: "multimodal", retrieval: "search", model: "Gemini 3.1 Pro", overall: 50.59, read: 59.49, insh: 87.59, stru: 52.82, vef: 35.01, con: 13.99, cov: 12.49, fid: 11.54, sem: 46.54, acc: 83.53, vqa: 31.54 },
 
     // Deep Research Agent
-    { category: "agent", retrieval: "agent", model: "Tongyi Deep Research (30B-A3B)", overall: 29.02, read: 54.27, insh: 62.67, stru: 40.07, vef: 12.86, con: 25.99, cov: 30.87, fid: 24.25, sem: 20.39, acc: 93.33, vqa: 20.39 },
-    { category: "agent", retrieval: "agent", model: "Perplexity Sonar Deep Research", overall: 37.55, read: 62.29, insh: 64.35, stru: 47.80, vef: 27.86, con: 33.12, cov: 41.51, fid: 16.68, sem: 50.79, acc: 87.75, vqa: 21.22 },
-    { category: "agent", retrieval: "agent", model: "ChatGPT Deep Research (o3-mini)", overall: 29.50, read: 52.40, insh: 63.61, stru: 37.30, vef: 29.29, con: 10.19, cov: 4.16, fid: 11.07, sem: 27.32, acc: 73.44, vqa: 21.75 },
-    { category: "agent", retrieval: "agent", model: "Gemini Deep Research (Gemini 3 Pro)", overall: 49.41, read: 84.53, insh: 89.56, stru: 70.86, vef: 35.71, con: 56.17, cov: 52.84, fid: 31.29, sem: 41.29, acc: 87.54, vqa: 28.45 },
-    { category: "agent", retrieval: "agent", model: "MM-ReSearchArt-v1", overall: 55.43, read: 62.15, insh: 77.40, stru: 49.41, vef: 79.29, con: 38.80, cov: 41.90, fid: 27.61, sem: 48.26, acc: 54.28, vqa: 41.42 }
+    { category: "agent", retrieval: "agent", model: "Tongyi Deep Research (30B-A3B)", overall: 29.02, read: 54.62, insh: 62.67, stru: 40.07, vef: 12.86, con: 25.99, cov: 30.87, fid: 24.25, sem: 20.39, acc: 93.33, vqa: 7.52 },
+    { category: "agent", retrieval: "agent", model: "Perplexity Sonar Deep Research", overall: 37.55, read: 53.64, insh: 64.35, stru: 47.80, vef: 27.86, con: 33.12, cov: 41.51, fid: 16.68, sem: 50.79, acc: 87.75, vqa: 21.22 },
+    { category: "agent", retrieval: "agent", model: "ChatGPT Deep Research (o3-mini)", overall: 29.50, read: 53.72, insh: 63.61, stru: 37.30, vef: 29.29, con: 10.19, cov: 4.16, fid: 11.07, sem: 27.32, acc: 73.44, vqa: 21.75 },
+    { category: "agent", retrieval: "agent", model: "Gemini Deep Research (Gemini 3 Pro)", overall: 49.41, read: 75.19, insh: 89.56, stru: 70.86, vef: 35.71, con: 56.17, cov: 52.84, fid: 31.29, sem: 41.29, acc: 87.54, vqa: 28.45 },
+    { category: "agent", retrieval: "agent", model: "MM-ReSearchArt-v1", webOnly: true, overall: 55.43, read: 62.15, insh: 77.40, stru: 49.41, vef: 79.29, con: 38.80, cov: 41.90, fid: 27.61, sem: 48.26, acc: 54.28, vqa: 41.42 }
   ];
 
   let state = { filter: "all", retrieval: "any", query: "", sortKey: "overall", sortDir: "desc" };
@@ -821,6 +821,7 @@
               <div class="model-tags">
                 ${modalityTag(r)}
                 ${retrievalTag(r)}
+                ${r.webOnly ? '<span class="tag" title="Not included in the paper benchmark table">Web-only entry</span>' : ''}
               </div>
             </div>
           </div>
@@ -1040,7 +1041,7 @@
           <a class="button" href="https://github.com/AIoT-MLSys-Lab/MMDeepResearch-Bench" target="_blank" rel="noopener">
             <span class="icon">⭐</span><span>Code</span>
           </a>
-          <a class="button" href="https://huggingface.co/papers/2601.12346" target="_blank" rel="noopener">
+          <a class="button" href="https://huggingface.co/datasets/MMDR-2025/MMdeepresearch" target="_blank" rel="noopener">
             <span class="icon">🧩</span><span>Dataset</span>
           </a>
           <a class="button" href="#leaderboard">
@@ -1153,10 +1154,10 @@
 
       <div class="content has-text-justified">
         <p>
-          MMDR-Bench comprises <strong>140 expert-crafted tasks</strong> spanning <strong>19 diverse domains</strong>. Each instance is packaged as an <strong>image-text bundle</strong>—a textual query paired with necessary visual artifacts. Images are treated as evidence: the agent must interpret them, verify claims, and cite sources in the final report.
+          MMDR-Bench comprises <strong>140 researcher-curated tasks</strong> spanning <strong>19 domains</strong>. Each task pairs a textual query with images that the agent must interpret and use as evidence in a cited report.
         </p>
         <p>
-          Tasks are organized into two complementary regimes: <strong>Daily</strong> (breadth) and <strong>Research</strong> (depth).
+          The benchmark includes <strong>40 Daily tasks</strong> and <strong>100 Research tasks</strong>.
         </p>
       </div>
 
@@ -1246,7 +1247,7 @@ Claim ... [2]
 
       <div class="content has-text-justified" style="margin-top: 20px;">
         <p>
-          All tasks were iteratively refined by <strong>PhD-level domain experts</strong> to ensure visual evidence is necessary—tasks cannot be solved by text search alone.
+          Researchers with relevant disciplinary training refined tasks for clarity, dependence on the supplied images, and citation verifiability.
         </p>
       </div>
 
@@ -1264,14 +1265,14 @@ Claim ... [2]
       <div class="leaderboard-container">
         <div class="leaderboard-header">
           <h3>🏆 Model Rankings</h3>
-          <p>Overall and per-metric results across 29 evaluated systems</p>
+          <p>28 benchmark systems and one web-only entry</p>
         </div>
 
         <div class="score-notes">
-          <b>How to read the scores:</b> all metrics are reported on a <b>0–100</b> scale (higher is better) and averaged across tasks.
+          <b>Versions:</b> <a href="https://arxiv.org/abs/2601.12346v1" target="_blank" rel="noopener">arXiv v1</a> reports 25 systems. The 28 benchmark rows below match the revised paper table; MM-ReSearchArt-v1 is a web-only entry and is not included in the paper's robustness analyses.
           <div class="mono">Overall = mean over tasks of (0.2 · FLAE + 0.5 · TRACE + 0.3 · MOSAIC)</div>
           <div style="margin-top:6px;">
-            <b>Tags:</b> each model row shows <b>Modality</b> (Single-Modal / Multimodal / Deep Research) and <b>Retrieval setting</b> (Offline / Web Search / Agent).
+            All scores are on a 0&ndash;100 scale (higher is better). Displayed MOSAIC submetrics average over applicable tasks, so their denominators may differ.
           </div>
         </div>
 
@@ -1374,12 +1375,9 @@ Claim ... [2]
           <strong>verifiable citations, faithful use of supplied images, consistent visual evidence, and coherent synthesis</strong>. These capabilities must hold together in the evidence-bearing output.
         </p>
 
-        <h4 style="font-size:16px; margin-bottom:6px; margin-top:18px;">2. More Evidence Can Actively Harm Entity Consistency
-</h4>
+        <h4 style="font-size:16px; margin-bottom:6px; margin-top:18px;">2. Citation Coverage and Entity Attribution Can Diverge</h4>
         <p class="muted">
-          While retrieval increases evidence coverage, it also introduces a compounding risk: <strong>as sources accumulate, consolidation errors become more likely than retrieval failures</strong>. 
-          In practice, Entity Mis-identification (EMI) emerges as the primary breakdown, where correct facts are systematically assigned to the wrong entities after multiple reasoning hops. 
-          For image-anchored tasks, this creates a particularly deceptive failure pattern—reports remain fluent and well-supported at the source level, yet are fundamentally incorrect at the entity level.
+          Gemini Deep Research has higher citation coverage than its Gemini 3 Pro backbone, yet shows more entity attribution errors in the failure analysis. Broader coverage does not guarantee that evidence is linked to the right entity.
         </p>
 
         <h4 style="font-size:16px; margin-bottom:6px; margin-top:18px;">3. Strong Writing Does Not Guarantee Strong Grounding</h4>
@@ -1390,18 +1388,14 @@ Claim ... [2]
           This dissociation highlights that fluent synthesis and grounded synthesis remain systematically separable capabilities.
         </p>
 
-        <h4 style="font-size:16px; margin-bottom:6px; margin-top:18px;">4. Vision Can Become a Liability When Fine-Grained Reading Is Unreliable</h4>
+        <h4 style="font-size:16px; margin-bottom:6px; margin-top:18px;">4. Visual Grounding and Detail Extraction Can Diverge</h4>
         <p class="muted">
-          Multimodality is not a guaranteed win. When the prompt already contains most necessary information, a vision-language model may over-trust noisy pixels and
-          misread small details (ticks, tiny legend keys, axis labels). These <strong>Detail Extraction failures (DTE)</strong> can cascade: a single wrong number or label
-          can poison downstream search queries and lead to a completely off-track report—even if the model is otherwise strong at writing.
+          In the Qwen 3 comparison, the vision-enabled variant shows stronger visual grounding but more extraction errors on details such as values, labels, and table cells.
         </p>
 
-        <h4 style="font-size:16px; margin-bottom:6px; margin-top:18px;">5. Visual Integrity Requires More Than Recognition</h4>
+        <h4 style="font-size:16px; margin-bottom:6px; margin-top:18px;">5. A Newer Backbone Can Outscore an Older Agent</h4>
         <p class="muted">
-          Correctly “recognizing what’s in the image” is only the start. Many tasks require converting visual evidence into checkable claims:
-          reading values, comparing trends, extracting architectural hyperparameters, or reconciling a table with text. This is reflected by MOSAIC’s separation into
-          <b>Sem.</b> (semantic match), <b>Acc.</b> (data accuracy), and <b>VQA</b> (complex reasoning). Systems can be semantically aligned yet still fail on numeric accuracy or multi-step visual reasoning.
+          Gemini Deep Research scores 49.41 versus 44.68 for its Gemini 3 Pro backbone. The later Gemini 3.1 Pro reaches 50.59, ahead of that earlier agent on the benchmark table.
         </p>
 
         <h4 style="font-size:16px; margin-bottom:6px; margin-top:18px;">6. Use Overall MMDR for Comparison and Components for Aggregate Diagnosis</h4>
@@ -1414,7 +1408,7 @@ Claim ... [2]
 
       <h3 style="margin-top:28px; font-size:20px;">Robustness Checks</h3>
       <p class="muted" style="margin-bottom:0;">
-        Controlled post-submission analyses test judge choice, task sampling, aggregation weights, and human anchoring without regenerating reports.
+        Supplemental analyses test judge choice, task sampling, aggregation weights, and human agreement without regenerating reports.
       </p>
 
       <div class="spec-grid">
@@ -1437,7 +1431,7 @@ Claim ... [2]
         <div class="spec">
           <h4>Aggregation Weights</h4>
           <p class="muted" style="margin:0; font-size:13px;">
-            Across six local perturbations of the official 0.2/0.5/0.3 weights on the original 28-system set, the winner and Top-3 remain unchanged.
+            Across six local perturbations of the official 0.2/0.5/0.3 weights on the 28-system benchmark table, the winner and Top-3 remain unchanged.
             Mean/minimum Spearman correlation with the official ranking is 0.978/0.964.
           </p>
         </div>
@@ -1459,21 +1453,19 @@ Claim ... [2]
         <table class="mini-table" aria-label="Failure mode glossary">
           <tr><th>DTE</th><td><b>Detail Extraction</b>: misreading small visual details (ticks, tiny text, legend keys).</td></tr>
           <tr><th>EMI</th><td><b>Entity Mis-identification</b>: mixing entities across sources (wrong person/product/paper).</td></tr>
-          <tr><th>RMD</th><td><b>Reasoning Mistake</b>: incorrect inference or logic even with correct evidence.</td></tr>
-          <tr><th>LKC</th><td><b>Link/Citation Issue</b>: dead, inaccessible, or irrelevant links; citation not supporting the claim.</td></tr>
-          <tr><th>STO</th><td><b>Style/Structure Off</b>: poor organization; missing required sections; not report-like.</td></tr>
+          <tr><th>RMD</th><td><b>Reference or Mapping Drift</b>: attributing a statement to the wrong image or reference.</td></tr>
+          <tr><th>LKC</th><td><b>Logical or Knowledge Conflict</b>: reasoning or claims inconsistent with the available evidence.</td></tr>
+          <tr><th>STO</th><td><b>Structural or Task-Level Omission</b>: missing report sections or required task content.</td></tr>
         </table>
       </div>
 
       <div class="figure-card" style="margin-top:24px;">
         <figure>
           <div class="figure-media">
-            <img class="paper-fig" src="assets/unified_failure_analysis.svg" alt="Unified failure analysis comparing Text vs. Vision and Base vs. Agent systems" />
+            <img class="paper-fig" src="assets/failure-analysis-v2.png" alt="Visual-evidence failure modes for Qwen text versus vision variants and Gemini base versus agent systems" />
           </div>
           <figcaption>
-            <strong>Figure 4:</strong> Unified failure mode analysis.
-            <strong>Left:</strong> Adding vision can increase DTE errors.
-            <strong>Right:</strong> Agentic systems can increase EMI due to complex context management.
+            <strong>Figure 4:</strong> Visual-evidence failure modes for text-only versus vision-enabled backbones (left) and base versus agentic systems (right).
           </figcaption>
         </figure>
       </div>
